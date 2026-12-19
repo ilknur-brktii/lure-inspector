@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lure-inspector"
+version = "0.1.0"
+description = "Static phishing analysis for suspicious HTML/SVG attachments, .eml emails and links"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.10"
+keywords = ["phishing", "security", "email", "html", "svg", "ioc", "malware-analysis"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Environment :: Console",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+lure-inspector = "lure_inspector.cli:main"
+
+[tool.setuptools]
+packages = ["lure_inspector"]
